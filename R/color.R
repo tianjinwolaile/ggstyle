@@ -161,3 +161,8 @@ scale_fill_sci <- function(...) {
   scale_color_sci(..., aesthetics = "fill")
 }
 
+scale_edge_color_sci <- function(...) {
+  scale_color_sci(..., aesthetics = "edge_color")
+}
+
+
